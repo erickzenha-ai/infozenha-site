@@ -39,11 +39,11 @@
         },
         {
           "src": "assets/img/seminovos/samsung-book-e20/02.webp",
-          "legenda": "Teclado"
+          "legenda": "Ligado, de frente"
         },
         {
           "src": "assets/img/seminovos/samsung-book-e20/03.webp",
-          "legenda": "Visão geral"
+          "legenda": "Teclado e etiqueta"
         },
         {
           "src": "assets/img/seminovos/samsung-book-e20/04.webp",
@@ -233,21 +233,6 @@
         {
           "src": "assets/img/seminovos/samsung-book-celeron/04.webp",
           "legenda": "Configuração real (tela Sobre)"
-        }
-      ]
-    },
-    {
-      "modelo": "Memória DDR5 8 GB para notebook",
-      "configuracao": "DDR5 SODIMM 8 GB 5600 MHz (PC5-5600) · original do Acer Nitro V15 · aceito troca por SSD NVMe de 1 ou 2 TB",
-      "preco": 550,
-      "condicao": "À vista no Pix · consulte condições de parcelamento",
-      "garantia": "90 dias",
-      "foto": "assets/img/seminovos/memoria-ddr5-8gb/01.webp",
-      "disponivel": true,
-      "fotos": [
-        {
-          "src": "assets/img/seminovos/memoria-ddr5-8gb/01.webp",
-          "legenda": "Foto real do pente"
         }
       ]
     }
